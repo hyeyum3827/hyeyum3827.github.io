@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>혜윰 만세력 — 2027 신년운세 · 궁합 · 작명</title>
+<title>만세력 사주 — 2027 신년운세 무료 맛보기</title>
 <style>
   :root {
     --bg: #FAF6EE; --paper: #FFFDF8; --ink: #1E1B18; --muted: #78716C;
@@ -13,16 +13,11 @@
     --water: #1D4ED8; --water-bg: #DBEAFE;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height: 1.55; padding: 18px 16px 40px; word-break: keep-all; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height: 1.55; padding: 18px 16px 40px; }
   .wrap { max-width: 640px; margin: 0 auto; }
-  header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 4px 2px 12px; border-bottom: 1.5px solid var(--ink); margin-bottom: 12px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; padding: 4px 2px 14px; border-bottom: 1.5px solid var(--ink); margin-bottom: 16px; }
   header h1 { margin: 0; font-family: Georgia, "Noto Serif KR", serif; font-size: 22px; font-weight: 700; }
   header .sub { font-size: 12px; color: var(--muted); }
-  .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 14px; background: #EFE7D6; padding: 4px; border-radius: 12px; }
-  .tab-btn { border: none; background: transparent; color: var(--muted); font-size: 13px; font-weight: 700; padding: 8px 4px; border-radius: 9px; cursor: pointer; font-family: inherit; transition: all .15s; display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1.25; }
-  .tab-btn.active { background: var(--ink); color: #fff; }
-  .tab-pane { display: none; }
-  .tab-pane.active { display: block; }
   .card { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 14px; overflow: hidden; }
   .card-title { font-size: 16px; font-weight: 700; margin: 0 0 12px; display: flex; align-items: center; justify-content: space-between; }
   .form-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
@@ -44,53 +39,26 @@
   .el-earth { color: var(--earth); background: var(--earth-bg); }
   .el-metal { color: var(--metal); background: var(--metal-bg); }
   .el-water { color: var(--water); background: var(--water-bg); }
-  .bars { display: grid; gap: 8px; }
-  .bar-row { display: grid; grid-template-columns: 52px 1fr 28px; align-items: center; gap: 8px; font-size: 13px; }
-  .bar-track { height: 10px; border-radius: 999px; background: #ECE5D5; overflow: hidden; }
+  .el-bars { display: flex; flex-direction: column; gap: 8px; }
+  .el-row { display: grid; grid-template-columns: 52px 1fr 34px; align-items: center; gap: 10px; font-size: 13px; }
+  .bar-track { height: 10px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); overflow: hidden; }
   .bar-fill { height: 100%; border-radius: 999px; }
-  .summary-box { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 13px 14px; font-size: 14px; margin-top: 10px; }
-  .summary-box b { color: var(--accent); }
-  .fortune-box { background: var(--accent-soft); border: 1px solid #FDE68A; border-radius: 12px; padding: 13px 14px; font-size: 14px; margin-top: 10px; }
-  .cta-card { background: var(--ink); color: #fff; border-radius: 14px; padding: 18px 16px; text-align: center; margin-top: 14px; }
-  .cta-card h3 { margin: 0 0 6px; font-size: 17px; font-weight: 700; }
-  .cta-card p { margin: 0 0 14px; font-size: 13px; color: #D6D3D1; line-height: 1.5; }
-  .cta-btn { display: block; width: 100%; padding: 13px 14px; border-radius: 10px; background: #FEE500; color: #191919; font-size: 15px; font-weight: 800; text-decoration: none; }
-  .name-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 8px 0 14px; }
-  .char-box { flex: 1; min-width: 78px; max-width: 130px; border: 1px solid var(--line); border-radius: 12px; padding: 12px 8px; text-align: center; background: var(--bg); }
-  .char-box .ch { font-size: 28px; font-weight: 800; line-height: 1.15; }
-  .char-box .cho { font-size: 12px; color: var(--muted); margin-top: 4px; }
-  .char-box .el-pill { display: inline-block; margin-top: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
-  .score-badge { display: inline-block; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
-  .person-label { font-size: 13px; font-weight: 800; color: var(--accent); margin: 12px 0 8px; padding-bottom: 4px; border-bottom: 1px dashed var(--line); }
-  .person-label:first-of-type { margin-top: 0; }
-  .score-hero { text-align: center; padding: 10px 0 14px; }
-  .score-num { font-family: Georgia, "Noto Serif KR", serif; font-size: 46px; font-weight: 800; color: var(--accent); line-height: 1.1; }
-  .score-tag { display: inline-block; margin-top: 8px; padding: 4px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 700; }
-  .pair-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
-  .p-box { border: 1px solid var(--line); border-radius: 12px; padding: 12px; text-align: center; background: var(--bg); }
-  .p-box .who { font-size: 12px; color: var(--muted); font-weight: 700; }
-  .p-box .ilju { font-size: 20px; font-weight: 800; margin-top: 4px; }
-  .p-box .el { font-size: 12px; margin-top: 4px; font-weight: 600; }
-  .hidden { display: none; }
-  .err { color: #B91C1C; font-size: 13px; margin-top: 8px; display: none; }
+  .summary-box { background: var(--accent-soft); border-radius: 10px; padding: 12px 14px; font-size: 14px; margin-top: 12px; }
+  .summary-box strong { color: var(--accent); }
+  .cta-card { background: #1E1B18; color: #FAF6EE; border-radius: 16px; padding: 20px 18px; margin-top: 16px; text-align: center; }
+  .cta-card .badge { display: inline-block; background: #B45309; color: #fff; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+  .cta-card h2 { margin: 4px 0 8px; font-size: 19px; line-height: 1.35; }
+  .cta-card p { margin: 0 0 14px; font-size: 13px; color: #D6D3CD; line-height: 1.5; }
+  .cta-btn { display: block; background: #FEE500; color: #191919; text-decoration: none; font-weight: 800; font-size: 15px; padding: 14px 16px; border-radius: 12px; }
+  .note { font-size: 11px; color: var(--muted); margin-top: 12px; text-align: center; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>혜윰 만세력</h1>
-    <div class="sub">2027 신년운세 · 궁합 · 작명</div>
+    <h1>만세력 사주</h1>
+    <span class="sub">무료 사주팔자 · 오행 보기</span>
   </header>
-
-  <div class="tabs" role="tablist">
-    <button class="tab-btn active" type="button" data-tab="saju">2027<br>신년운세</button>
-    <button class="tab-btn" type="button" data-tab="gunghap">궁합</button>
-    <button class="tab-btn" type="button" data-tab="naming">작명</button>
-  </div>
-
-  <!-- TAB 1: 2027 신년운세 -->
-  <div id="pane-saju" class="tab-pane active">
-    
   <div class="card">
     <div class="card-title">내 사주 정보 입력</div>
     <div class="form-grid">
@@ -129,183 +97,16 @@
 
   <div class="cta-card">
     <span class="badge">2027 정미년 특별 리포트</span>
-    <h2>내 사주로 보는<br>2027년 신년운세<br>A4 5페이지 상세 PDF<br>(4,900원)</h2>
-    <p>재물운 · 일/사업운 · 대인/연애운 · 건강운<br>1~12월 월별 흐름과 개운법까지<br>한 번에 정리해 드려요.</p>
+    <h2>내 사주로 보는 2027년 신년운세<br>A4 5페이지 상세 PDF<br>(4,900원)</h2>
+    <p>재물운 · 일/사업운 · 대인/연애운 · 건강운<br>1~12월 월별 흐름과 개운법까지 한 번에 정리해 드려요.</p>
     <a class="cta-btn" href="https://open.kakao.com/o/sZPRqR1i" target="_blank" rel="noopener">
-      💬 카카오톡으로<br>2027 신년운세 PDF 신청하기
+      💬 카카오톡으로 2027 신년운세 PDF 신청하기
     </a>
   </div>
   <p class="note">양력·음력(윤달 포함) 절기 기준 정통 만세력 계산입니다</p>
-  </div>
-
-  <!-- TAB 2: 이름풀이 -->
-  <div id="pane-naming" class="tab-pane">
-    <div class="card">
-      <div class="card-title">이름 · 생년월일 입력</div>
-      <div class="form-grid">
-        <div class="field">
-          <label for="nmUserName">한글 이름 (성+이름)</label>
-          <input id="nmUserName" type="text" placeholder="예: 김서윤" maxlength="6">
-        </div>
-        <div class="field">
-          <label for="nmGender">성별</label>
-          <select id="nmGender"><option value="" selected>선택</option><option value="female">여성</option><option value="male">남성</option></select>
-        </div>
-        <div class="field">
-          <label for="nmBirthDate">생년월일</label>
-          <input id="nmBirthDate" type="date" value="">
-        </div>
-        <div class="field">
-          <label for="nmCalType">양력 / 음력</label>
-          <select id="nmCalType"><option value="solar">양력</option><option value="lunar">음력 (평달)</option><option value="lunar_leap">음력 (윤달)</option></select>
-        </div>
-        <div class="field full">
-          <label for="nmBirthTime">태어난 시간 (선택)</label>
-          <select id="nmBirthTime">
-            <option value="-1">시간 모름 (6글자 기준 분석)</option>
-            <option value="0">자시 (23:30~01:29)</option><option value="2">축시 (01:30~03:29)</option>
-            <option value="4">인시 (03:30~05:29)</option><option value="6">묘시 (05:30~07:29)</option>
-            <option value="8">진시 (07:30~09:29)</option><option value="10">사시 (09:30~11:29)</option>
-            <option value="12">오시 (11:30~13:29)</option><option value="14">미시 (13:30~15:29)</option>
-            <option value="16">신시 (15:30~17:29)</option><option value="18">유시 (17:30~19:29)</option>
-            <option value="20">술시 (19:30~21:29)</option><option value="22">해시 (21:30~23:29)</option>
-          </select>
-        </div>
-      </div>
-      <div id="nmErrMsg" class="err"></div>
-      <button id="nmCalcBtn" class="btn" type="button">무료 이름풀이 보기</button>
-    </div>
-
-    <div id="nmResultArea" class="hidden">
-      <div class="card">
-        <div class="card-title">
-          <span>한글 발음오행 분석</span>
-          <span id="nmFlowBadge" class="score-badge"></span>
-        </div>
-        <div id="nmChars" class="name-row"></div>
-        <div id="nmFlowSummary" class="summary-box"></div>
-      </div>
-      <div class="card">
-        <div class="card-title">
-          <span>내 사주 오행 · 이름 보완 궁합</span>
-          <span id="nmMatchBadge" class="score-badge"></span>
-        </div>
-        <div id="nmBars" class="bars"></div>
-        <div id="nmMatchSummary" class="summary-box"></div>
-      </div>
-    </div>
-    <div class="cta-card">
-      <span class="badge">정통 성명학 특별 리포트</span>
-      <h2>내 사주에 맞는<br>정밀 이름풀이 · 작명<br>맞춤 분석 상세 PDF<br>(9,900원)</h2>
-      <p>한자 원획수(81수리 4격) · 음양배합 · 불용문자 점검<br>개명 및 아기 이름 추천까지<br>한 번에 정리해 드려요.</p>
-      <a class="cta-btn" href="https://open.kakao.com/o/sZPRqR1i" target="_blank" rel="noopener">
-        💬 카카오톡으로<br>정밀 작명 · 이름풀이 PDF 신청하기
-      </a>
-    </div>
-    <p class="note">사주 부족 오행과 한자 원획수 기준 정통 성명학 분석입니다</p>
-  </div>
-
-  <!-- TAB 3: 2인 궁합 -->
-  <div id="pane-gunghap" class="tab-pane">
-    <div class="card">
-      <div class="person-label">첫 번째 사람 (나)</div>
-      <div class="form-grid">
-        <div class="field">
-          <label for="ghG1">성별</label>
-          <select id="ghG1"><option value="female">여성</option><option value="male">남성</option></select>
-        </div>
-        <div class="field">
-          <label for="ghC1">양력 / 음력</label>
-          <select id="ghC1"><option value="solar">양력</option><option value="lunar">음력 (평달)</option><option value="lunar_leap">음력 (윤달)</option></select>
-        </div>
-        <div class="field">
-          <label for="ghD1">생년월일</label>
-          <input id="ghD1" type="date" value="">
-        </div>
-        <div class="field">
-          <label for="ghT1">태어난 시간</label>
-          <select id="ghT1">
-            <option value="-1">시간 모름</option>
-            <option value="0">자시 (23:30~01:29)</option><option value="2">축시 (01:30~03:29)</option>
-            <option value="4">인시 (03:30~05:29)</option><option value="6">묘시 (05:30~07:29)</option>
-            <option value="8">진시 (07:30~09:29)</option><option value="10">사시 (09:30~11:29)</option>
-            <option value="12">오시 (11:30~13:29)</option><option value="14">미시 (13:30~15:29)</option>
-            <option value="16">신시 (15:30~17:29)</option><option value="18">유시 (17:30~19:29)</option>
-            <option value="20">술시 (19:30~21:29)</option><option value="22">해시 (21:30~23:29)</option>
-          </select>
-        </div>
-      </div>
-
-      <div class="person-label">두 번째 사람 (상대방)</div>
-      <div class="form-grid">
-        <div class="field">
-          <label for="ghG2">성별</label>
-          <select id="ghG2"><option value="male">남성</option><option value="female">여성</option></select>
-        </div>
-        <div class="field">
-          <label for="ghC2">양력 / 음력</label>
-          <select id="ghC2"><option value="solar">양력</option><option value="lunar">음력 (평달)</option><option value="lunar_leap">음력 (윤달)</option></select>
-        </div>
-        <div class="field">
-          <label for="ghD2">생년월일</label>
-          <input id="ghD2" type="date" value="">
-        </div>
-        <div class="field">
-          <label for="ghT2">태어난 시간</label>
-          <select id="ghT2">
-            <option value="-1">시간 모름</option>
-            <option value="0">자시 (23:30~01:29)</option><option value="2">축시 (01:30~03:29)</option>
-            <option value="4">인시 (03:30~05:29)</option><option value="6">묘시 (05:30~07:29)</option>
-            <option value="8">진시 (07:30~09:29)</option><option value="10">사시 (09:30~11:29)</option>
-            <option value="12">오시 (11:30~13:29)</option><option value="14">미시 (13:30~15:29)</option>
-            <option value="16">신시 (15:30~17:29)</option><option value="18">유시 (17:30~19:29)</option>
-            <option value="20">술시 (19:30~21:29)</option><option value="22">해시 (21:30~23:29)</option>
-          </select>
-        </div>
-      </div>
-      <div id="ghErrMsg" class="err"></div>
-      <button id="ghCalcBtn" class="btn" type="button">무료 궁합 보기</button>
-    </div>
-
-    <div id="ghResultArea" class="hidden">
-      <div class="card">
-        <div class="score-hero">
-          <div id="ghScoreNum" class="score-num">88점</div>
-          <div id="ghScoreTag" class="score-tag">서로 채워 주는 궁합</div>
-        </div>
-        <div id="ghPairGrid" class="pair-grid"></div>
-        <div id="ghStemSummary" class="summary-box"></div>
-      </div>
-      <div class="card">
-        <div class="card-title">배우자 자리 · 오행 보완 흐름</div>
-        <div id="ghBranchSummary" class="summary-box"></div>
-        <div id="ghCompSummary" class="summary-box"></div>
-      </div>
-    </div>
-    <div class="cta-card">
-      <span class="badge">2027 정미년 2인 궁합 리포트</span>
-      <h2>두 사람으로 보는<br>정밀 궁합 · 연애운<br>A4 상세 분석 PDF<br>(7,900원)</h2>
-      <p>속궁합 · 결혼 시기 · 갈등 풀이 · 오행 보완<br>2027년 두 사람의 월별 애정 흐름까지<br>한 번에 정리해 드려요.</p>
-      <a class="cta-btn" href="https://open.kakao.com/o/sZPRqR1i" target="_blank" rel="noopener">
-        💬 카카오톡으로<br>정밀 궁합 PDF 신청하기
-      </a>
-    </div>
-    <p class="note">두 사람의 일주·오행 합충 기준 정통 사주 궁합 분석입니다</p>
-  </div>
 </div>
 
 <script>
-// Tab switcher
-document.querySelectorAll('.tab-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
-    btn.classList.add('active');
-    document.getElementById('pane-' + btn.dataset.tab).classList.add('active');
-  });
-});
-
-
 const STEMS = ["갑","을","병","정","무","기","경","신","임","계"];
 const STEMS_HJ = ["甲","乙","丙","丁","戊","己","庚","辛","壬","癸"];
 const BRANCHES = ["자","축","인","묘","진","사","오","미","신","유","술","해"];
@@ -362,7 +163,6 @@ function lunarToSolar(y, m, d, isLeap) {
   const dt = new Date(Date.UTC(sy, sm - 1, sd + (d - 1)));
   return [dt.getUTCFullYear(), dt.getUTCMonth() + 1, dt.getUTCDate()];
 }
-
 function render() {
   const dateStr = document.getElementById("inDate").value;
   if (!dateStr) { alert("생년월일을 선택해 주세요."); return; }
@@ -402,232 +202,6 @@ function render() {
   document.getElementById("elSummary").innerHTML = `가장 강한 기운은 <strong>${EL_NAME[maxIdx]}</strong>이고, 보완하면 좋은 기운은 <strong>${lacking}</strong>입니다.`;
 }
 document.getElementById("btnCalc").onclick = render;
-
-
-// --- Naming Module ---
-(function() {
-  const CHO = ['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ','ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
-  const CHO_EL = {
-    'ㄱ':0,'ㄲ':0,'ㅋ':0,'ㄴ':1,'ㄷ':1,'ㄸ':1,'ㄹ':1,'ㅌ':1,
-    'ㅇ':2,'ㅎ':2,'ㅅ':3,'ㅆ':3,'ㅈ':3,'ㅉ':3,'ㅊ':3,'ㅁ':4,'ㅂ':4,'ㅃ':4,'ㅍ':4
-  };
-  const EL_NAME = ['목(木)', '화(火)', '토(土)', '금(金)', '수(水)'];
-  const EL_CLASS = ['el-wood', 'el-fire', 'el-earth', 'el-metal', 'el-water'];
-  const EL_COLOR = ['#15803D', '#B91C1C', '#B45309', '#475569', '#1D4ED8'];
-  const EL_DESC = ['성장·추진력·창의력','열정·표현력·활동성','신뢰·안정감·포용력','결단력·재물관리·원칙','지혜·유연함·소통력'];
-
-  function getInitialEl(ch) {
-    const code = ch.charCodeAt(0) - 0xAC00;
-    if (code < 0 || code > 11171) return null;
-    const cho = CHO[Math.floor(code / (21 * 28))];
-    return { ch, cho, el: CHO_EL[cho] };
-  }
-  function rel(a, b) {
-    if (a === b) return '비화(같은 기운)';
-    if ((a + 1) % 5 === b) return '상생(자연스럽게 돕는 흐름)';
-    if ((b + 1) % 5 === a) return '역생(뒤에서 받쳐주는 흐름)';
-    if ((a + 2) % 5 === b) return '상극(부딪힘·긴장)';
-    return '역극(조절 필요)';
-  }
-  function isGoodRel(a, b) {
-    return a === b || (a + 1) % 5 === b || (b + 1) % 5 === a;
-  }
-
-  document.getElementById('nmCalcBtn').addEventListener('click', () => {
-    const errEl = document.getElementById('nmErrMsg');
-    errEl.style.display = 'none';
-    const rawName = document.getElementById('nmUserName').value.trim().replace(/\s+/g, '');
-    if (rawName.length < 2 || rawName.length > 5) {
-      errEl.textContent = '한글 이름을 2~5글자로 입력해 주세요.';
-      errEl.style.display = 'block';
-      return;
-    }
-    const chars = [];
-    for (const c of rawName) {
-      const info = getInitialEl(c);
-      if (!info) {
-        errEl.textContent = '이름은 완성된 한글로 입력해 주세요.';
-        errEl.style.display = 'block';
-        return;
-      }
-      chars.push(info);
-    }
-    const bd = document.getElementById('nmBirthDate').value;
-    if (!bd) { errEl.textContent = '생년월일을 선택해 주세요.'; errEl.style.display = 'block'; return; }
-    const [yy, mm, dd] = bd.split('-').map(Number);
-    const calType = document.getElementById('nmCalType').value;
-    let sy = yy, sm = mm, sd = dd;
-    if (calType !== 'solar') {
-      const res = lunarToSolar(yy, mm, dd, calType === 'lunar_leap');
-      if (res) { sy = res[0]; sm = res[1]; sd = res[2]; }
-      else { errEl.textContent = '입력하신 음력 날짜를 양력으로 변환할 수 없어요.'; errEl.style.display = 'block'; return; }
-    }
-    const hr = Number(document.getElementById('nmBirthTime').value);
-    const saju = calcSaju(sy, sm, sd, hr);
-    const counts = [0, 0, 0, 0, 0];
-    counts[STEM_EL[saju.yStem]]++; counts[BRANCH_EL[saju.yBranch]]++;
-    counts[STEM_EL[saju.mStem]]++; counts[BRANCH_EL[saju.mBranch]]++;
-    counts[STEM_EL[saju.dStem]]++; counts[BRANCH_EL[saju.dBranch]]++;
-    if (saju.hStem !== null) { counts[STEM_EL[saju.hStem]]++; counts[BRANCH_EL[saju.hBranch]]++; }
-
-    const minCount = Math.min(...counts);
-    const lackingEls = counts.map((v, i) => v === minCount ? i : -1).filter(i => i >= 0);
-
-    document.getElementById('nmChars').innerHTML = chars.map((c, idx) => `
-      <div class="char-box">
-        <div class="ch">${c.ch}</div>
-        <div class="cho">초성 '${c.cho}' · ${idx === 0 ? '성씨' : '이름'}</div>
-        <div class="el-pill ${EL_CLASS[c.el]}">${EL_NAME[c.el]}</div>
-      </div>
-    `).join('');
-
-    let goodSteps = 0, pairTexts = [];
-    for (let i = 0; i < chars.length - 1; i++) {
-      const a = chars[i], b = chars[i + 1];
-      if (isGoodRel(a.el, b.el)) goodSteps++;
-      pairTexts.push(`${a.ch}(${EL_NAME[a.el]}) → ${b.ch}(${EL_NAME[b.el]}) : <b>${rel(a.el, b.el)}</b>`);
-    }
-    const totalPairs = chars.length - 1;
-    document.getElementById('nmFlowBadge').textContent = goodSteps === totalPairs ? '발음 흐름 원활' : (goodSteps > 0 ? '보통 흐름' : '상극 조절 필요');
-    document.getElementById('nmFlowSummary').innerHTML = pairTexts.join('<br>') +
-      `<br><br>발음오행은 이름 글자들이 서로 기운을 도와주며 자연스럽게 흘러가는지 보는 기준입니다. ${goodSteps === totalPairs ? '이름의 소리 기운이 막힘없이 이어져 듣는 사람에게도 안정감과 호감을 주는 구조예요.' : '중간에 부딪히는 소리 기운이 있어 한자 획수(81수리)에서 보완이 잘 되어 있는지 함께 확인하는 것이 중요해요.'}`;
-
-    const maxVal = Math.max(3, ...counts);
-    document.getElementById('nmBars').innerHTML = counts.map((cnt, i) => `
-      <div class="bar-row">
-        <span>${EL_NAME[i]}</span>
-        <div class="bar-track"><div class="bar-fill" style="width:${Math.round((cnt / maxVal) * 100)}%;background:${EL_COLOR[i]}"></div></div>
-        <span>${cnt}개</span>
-      </div>
-    `).join('');
-
-    const nameEls = chars.slice(1).map(c => c.el);
-    const hits = nameEls.filter(e => lackingEls.includes(e));
-    const lackNames = lackingEls.map(i => EL_NAME[i]).join(', ');
-    const lackDescs = lackingEls.map(i => `${EL_NAME[i]}(${EL_DESC[i]})`).join(', ');
-    if (hits.length > 0) {
-      document.getElementById('nmMatchBadge').textContent = '사주 보완 우수';
-      document.getElementById('nmMatchSummary').innerHTML = `사주에서 가장 부족하거나 채워야 할 기운은 <b>${lackDescs}</b>입니다.<br><br>현재 이름에 부족한 <b>${hits.map(i => EL_NAME[i]).join(', ')}</b> 기운이 포함되어 있어 사주의 빈틈을 소리로 잘 메워 주고 있어요. 다만 실제 성명학에서는 한글 발음뿐만 아니라 <b>한자 원획수 81수리(원·형·이·정 4격)</b>가 길수인지, 불용문자는 없는지까지 맞아야 완성됩니다.`;
-    } else {
-      document.getElementById('nmMatchBadge').textContent = '한자 보완 확인 필요';
-      document.getElementById('nmMatchSummary').innerHTML = `사주에서 가장 부족하거나 채워야 할 기운은 <b>${lackDescs}</b>입니다.<br><br>현재 이름의 한글 발음오행(${nameEls.map(i => EL_NAME[i]).join(' · ')})에는 <b>${lackNames}</b> 기운이 직접 들어 있지 않아요. 이런 경우에는 이름의 <b>한자 뜻(자원오행)과 원획수 81수리</b>에서 부족한 기운을 채우고 있는지 정밀하게 따져보는 것이 핵심입니다.`;
-    }
-    const ra = document.getElementById('nmResultArea');
-    ra.classList.remove('hidden');
-    ra.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
-})();
-
-// --- Gunghap Module ---
-(function() {
-  const STEMS_KR = ['갑','을','병','정','무','기','경','신','임','계'];
-  const STEMS_HJ = ['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'];
-  const BRANCH_KR = ['자','축','인','묘','진','사','오','미','신','유','술','해'];
-  const BRANCH_HJ = ['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
-  const ZODIAC_KR = ['쥐띠','소띠','호랑이띠','토끼띠','용띠','뱀띠','말띠','양띠','원숭이띠','닭띠','개띠','돼지띠'];
-  const EL_NAME = ['목(木)', '화(火)', '토(土)', '금(金)', '수(水)'];
-
-  function resolvePerson(dId, cId, tId) {
-    const bd = document.getElementById(dId).value;
-    if (!bd) return null;
-    const [yy, mm, dd] = bd.split('-').map(Number);
-    const ct = document.getElementById(cId).value;
-    let sy = yy, sm = mm, sd = dd;
-    if (ct !== 'solar') {
-      const res = lunarToSolar(yy, mm, dd, ct === 'lunar_leap');
-      if (!res) return { err: '입력하신 음력 날짜를 양력으로 변환할 수 없어요.' };
-      sy = res[0]; sm = res[1]; sd = res[2];
-    }
-    const hr = Number(document.getElementById(tId).value);
-    const saju = calcSaju(sy, sm, sd, hr);
-    const counts = [0, 0, 0, 0, 0];
-    counts[STEM_EL[saju.yStem]]++; counts[BRANCH_EL[saju.yBranch]]++;
-    counts[STEM_EL[saju.mStem]]++; counts[BRANCH_EL[saju.mBranch]]++;
-    counts[STEM_EL[saju.dStem]]++; counts[BRANCH_EL[saju.dBranch]]++;
-    if (saju.hStem !== null) { counts[STEM_EL[saju.hStem]]++; counts[BRANCH_EL[saju.hBranch]]++; }
-    return { saju, counts };
-  }
-  function isYukhap(b1, b2) { return [[0,1],[2,11],[3,10],[4,9],[5,8],[6,7]].some(([a,b]) => (a===b1&&b===b2)||(a===b2&&b===b1)); }
-  function isChung(b1, b2) { return Math.abs(b1 - b2) === 6; }
-  function isSamhap(b1, b2) { return b1 !== b2 && [[8,0,4],[11,3,7],[2,6,10],[5,9,1]].some(g => g.includes(b1) && g.includes(b2)); }
-
-  document.getElementById('ghCalcBtn').addEventListener('click', () => {
-    const errEl = document.getElementById('ghErrMsg');
-    errEl.style.display = 'none';
-    const p1 = resolvePerson('ghD1', 'ghC1', 'ghT1');
-    const p2 = resolvePerson('ghD2', 'ghC2', 'ghT2');
-    if (!p1 || !p2 || p1.err || p2.err) {
-      errEl.textContent = (p1 && p1.err) || (p2 && p2.err) || '두 분의 생년월일을 모두 입력해 주세요.';
-      errEl.style.display = 'block';
-      return;
-    }
-    const s1 = p1.saju, s2 = p2.saju;
-    const el1 = STEM_EL[s1.dStem], el2 = STEM_EL[s2.dStem];
-    let score = 76, stemTitle = '', stemDesc = '';
-    if (Math.abs(s1.dStem - s2.dStem) === 5) {
-      score += 14; stemTitle = '천간합 · 자석처럼 끌리는 인연';
-      stemDesc = `두 분의 본성(일간)이 <b>천간합</b>으로 맞물려 처음부터 자연스러운 끌림과 정서적 친밀감이 강하게 작용하는 조합이에요.`;
-    } else if ((el1 + 1) % 5 === el2 || (el2 + 1) % 5 === el1) {
-      score += 10;
-      const giver = (el1 + 1) % 5 === el2 ? '첫 번째 분이 두 번째 분을' : '두 번째 분이 첫 번째 분을';
-      stemTitle = '상생 · 서로 힘을 보태 주는 사이';
-      stemDesc = `기운이 상생으로 흐르고 있어 <b>${giver}</b> 자연스럽게 챙기고 북돋아 주며 관계가 편안하게 유지됩니다.`;
-    } else if (el1 === el2) {
-      score += 6; stemTitle = '비화 · 친구처럼 말이 잘 통하는 사이';
-      stemDesc = `같은 오행 기운을 타고나 가치관과 생활 템포가 비슷하고, 오래 만나도 어색함이 적은 동료 같은 궁합이에요.`;
-    } else {
-      score -= 2; stemTitle = '자극과 조율 · 다른 매력이 만나는 사이';
-      stemDesc = `서로 다른 성향의 오행이 만나 처음엔 강하게 끌리지만, 표현 방식 차이에서 오는 오해만 줄이면 오히려 서로를 성장시키는 관계입니다.`;
-    }
-    let branchDesc = '';
-    if (isYukhap(s1.dBranch, s2.dBranch)) {
-      score += 8; branchDesc = `배우자 자리(일지)가 <b>육합</b>으로 묶여 있어 같이 시간을 보낼수록 정이 깊어지고 현실적인 합이 매우 잘 맞습니다.`;
-    } else if (isSamhap(s1.dBranch, s2.dBranch)) {
-      score += 6; branchDesc = `배우자 자리가 <b>삼합</b>의 흐름에 있어 함께 무언가를 계획하거나 목표를 이룰 때 시너지가 크게 납니다.`;
-    } else if (isChung(s1.dBranch, s2.dBranch)) {
-      score -= 5; branchDesc = `배우자 자리에 <b>충(沖)</b>이 있어 한쪽이 예민해질 때 말투가 직설적으로 부딪히기 쉬우니, 다툴 때 한 템포 쉬어 가는 규칙이 꼭 필요해요.`;
-    } else {
-      score += 2; branchDesc = `배우자 자리의 충돌 없이 무난하게 어우러지는 구조로, 큰 기복 없이 일상을 함께 꾸려 가기 좋습니다.`;
-    }
-    const min1 = Math.min(...p1.counts), min2 = Math.min(...p2.counts);
-    const lack1 = p1.counts.map((v, i) => v === min1 ? i : -1).filter(i => i >= 0);
-    const lack2 = p2.counts.map((v, i) => v === min2 ? i : -1).filter(i => i >= 0);
-    const help1 = lack1.filter(i => p2.counts[i] >= 2);
-    const help2 = lack2.filter(i => p1.counts[i] >= 2);
-    if (help1.length || help2.length) score += 4;
-    score = Math.max(66, Math.min(97, score));
-
-    document.getElementById('ghScoreNum').textContent = `${score}점`;
-    document.getElementById('ghScoreTag').textContent = stemTitle;
-    document.getElementById('ghPairGrid').innerHTML = `
-      <div class="p-box">
-        <div class="who">나 · ${ZODIAC_KR[s1.yBranch]}</div>
-        <div class="ilju">${STEMS_KR[s1.dStem]}${BRANCH_KR[s1.dBranch]}일주</div>
-        <div class="el">${STEMS_HJ[s1.dStem]}${BRANCH_HJ[s1.dBranch]} · ${EL_NAME[el1]} 기운</div>
-      </div>
-      <div class="p-box">
-        <div class="who">상대방 · ${ZODIAC_KR[s2.yBranch]}</div>
-        <div class="ilju">${STEMS_KR[s2.dStem]}${BRANCH_KR[s2.dBranch]}일주</div>
-        <div class="el">${STEMS_HJ[s2.dStem]}${BRANCH_HJ[s2.dBranch]} · ${EL_NAME[el2]} 기운</div>
-      </div>
-    `;
-    document.getElementById('ghStemSummary').innerHTML = stemDesc;
-    document.getElementById('ghBranchSummary').innerHTML = branchDesc;
-    let compMsg = '';
-    if (help1.length || help2.length) {
-      compMsg = `오행 보완을 보면 `;
-      if (help1.length) compMsg += `상대방이 나에게 부족한 <b>${help1.map(i=>EL_NAME[i]).join(', ')}</b> 기운을 채워 주고 `;
-      if (help2.length) compMsg += `${help1.length ? '동시에 ' : ''}내가 상대방에게 부족한 <b>${help2.map(i=>EL_NAME[i]).join(', ')}</b> 기운을 보완해 줍니다. `;
-      compMsg += `함께 있을 때 서로의 빈틈을 메워 주는 실속 있는 궁합이에요.`;
-    } else {
-      compMsg = `두 분은 비슷한 오행 결을 공유하고 있어 취향은 잘 맞지만, 2027년처럼 운의 흐름이 바뀔 때 서로 예민해지는 달이 겹치지 않도록 미리 시기를 짚어 두는 것이 좋아요.`;
-    }
-    document.getElementById('ghCompSummary').innerHTML = compMsg;
-    const ra = document.getElementById('ghResultArea');
-    ra.classList.remove('hidden');
-    ra.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
-})();
 </script>
 </body>
 </html>
