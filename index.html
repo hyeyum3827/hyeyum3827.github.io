@@ -112,17 +112,16 @@
   .hanja-box .hj-notice { color: var(--ink); }
   .hanja-box .hj-foot { font-size: 11.5px; color: var(--muted); margin-top: 6px; }
 
-  /* ── 작명 한자 선택기 (글자별 가로 스크롤) ── */
-  .hj-picker { grid-column: 1 / -1; width: 100%; min-width: 0; max-width: 100%; display: flex; flex-direction: column; gap: 8px; overflow: hidden; }
+  /* ── 작명 한자 선택기 (글자별 가로 스크롤 · 이름 입력칸 바로 밀착) ── */
+  .hj-picker { grid-column: 1 / -1; width: 100%; min-width: 0; max-width: 100%; display: flex; flex-direction: column; gap: 5px; overflow: hidden; margin-top: -4px; }
   .hj-picker.hidden { display: none; }
-  .hj-pick-hint { font-size: 11.5px; color: var(--muted); line-height: 1.5; }
-  .hj-pick-hint b { color: var(--earth); font-weight: 700; }
-  .hj-pick-row { width: 100%; min-width: 0; max-width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 8px 0 4px 10px; overflow: hidden; }
-  .hj-pick-head { display: flex; align-items: center; gap: 6px; padding-right: 10px; margin-bottom: 2px; font-size: 12px; font-weight: 700; color: var(--ink); min-width: 0; }
-  .hj-pick-syl { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 8px; background: var(--paper); border: 1px solid var(--line); font-size: 13px; font-weight: 800; color: var(--ink); line-height: 1; }
-  .hj-pick-role { flex: 0 0 auto; font-size: 11px; font-weight: 600; color: var(--muted); }
-  .hj-pick-cur { margin-left: auto; font-size: 14px; font-weight: 800; color: var(--earth); }
-  .hj-pick-scroll { display: flex; flex-wrap: nowrap; align-items: stretch; gap: 6px; width: 100%; min-width: 0; max-width: 100%; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; padding: 4px 10px 6px 0; scrollbar-width: thin; }
+  .hj-pick-row { display: flex; flex-direction: row; align-items: center; gap: 6px; width: 100%; min-width: 0; max-width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 6px 0 6px 8px; overflow: hidden; }
+  .hj-pick-head { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-width: 32px; padding-right: 4px; font-size: 12px; font-weight: 700; color: var(--ink); line-height: 1; }
+  .hj-pick-syl { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 8px; background: var(--paper); border: 1px solid var(--line); font-size: 15px; font-weight: 800; color: var(--ink); line-height: 1; }
+  .hj-pick-meta { display: flex; align-items: center; justify-content: center; gap: 3px; min-height: 13px; }
+  .hj-pick-role { flex: 0 0 auto; font-size: 10px; font-weight: 600; color: var(--muted); line-height: 1.1; white-space: nowrap; }
+  .hj-pick-cur { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: var(--earth); line-height: 1.1; }
+  .hj-pick-scroll { flex: 1 1 auto; display: flex; flex-wrap: nowrap; align-items: stretch; gap: 6px; width: auto; min-width: 0; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; padding: 2px 10px 2px 0; scrollbar-width: thin; }
   .hj-pick-scroll::-webkit-scrollbar { height: 4px; }
   .hj-pick-scroll::-webkit-scrollbar-thumb { background: var(--line); border-radius: 999px; }
   .hj-chip { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 46px; padding: 5px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-family: inherit; cursor: pointer; white-space: nowrap; line-height: 1.15; -webkit-appearance: none; appearance: none; touch-action: manipulation; }
@@ -132,11 +131,11 @@
   .hj-chip.active .hj-chip-hun { color: var(--accent); font-weight: 700; }
   .hj-chip-none { font-size: 12px; font-weight: 700; color: var(--muted); padding: 5px 12px; }
   .hj-chip-none.active { color: var(--accent); }
-  .hj-pick-empty { font-size: 11.5px; color: var(--muted); padding: 2px 10px 6px 0; line-height: 1.5; word-break: keep-all; }
+  .hj-pick-empty { flex: 1 1 auto; min-width: 0; font-size: 11.5px; color: var(--muted); padding: 2px 10px 2px 0; line-height: 1.5; word-break: keep-all; }
   .hj-pick-empty b { color: var(--earth); }
-  .hj-pick-note { font-size: 11.5px; color: var(--accent); background: var(--accent-soft); border-radius: 8px; padding: 6px 10px; line-height: 1.5; word-break: keep-all; }
-  .hj-pick-note b { color: var(--accent); }
-  .hj-pick-note.hidden { display: none; }
+  .field.nm-hj-manual { margin-top: -2px; }
+  .field.nm-hj-manual input { height: 40px; font-size: 13px; background: var(--paper); }
+  .field.nm-hj-manual input::placeholder { color: var(--muted); opacity: .85; }
   .hidden { display: none; }
   .err { color: #B91C1C; font-size: 13px; margin-top: 8px; display: none; font-weight: 600; }
 </style>
@@ -305,8 +304,8 @@
       <div class="card-title">이름 · 생년월일 입력</div>
       <div class="form-grid">
         <div class="field full"><label for="nmUserName">현재 이름 또는 성씨 (한글)</label><input id="nmUserName" type="text" value="" placeholder="예: 김서윤 (성씨만 입력해도 OK)" maxlength="10" autocomplete="off"></div>
-        <div class="field full"><label for="nmHanja">이름 한자 (선택)</label><input id="nmHanja" type="text" value="" placeholder="예: 金潤貞 (모르면 비워두세요)" maxlength="12" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
         <div id="nmHanjaPicker" class="hj-picker hidden" aria-label="글자별 한자 선택"></div>
+        <div class="field full nm-hj-manual"><input id="nmHanja" type="text" value="" placeholder="한자 직접 입력·붙여넣기 (모르면 비워두세요)" aria-label="한자 직접 입력·붙여넣기 (선택)" maxlength="12" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
         <div class="field"><label for="nmGender">성별</label><select id="nmGender"><option value="" selected>선택</option><option value="female">여성</option><option value="male">남성</option></select></div>
         <div class="field"><label for="nmCalType">양력 / 음력</label><select id="nmCalType"><option value="solar">양력</option><option value="lunar">음력 (평달)</option><option value="lunar_leap">음력 (윤달)</option></select></div>
         <div class="field full"><label for="nmBirthDate">생년월일</label><input id="nmBirthDate" type="date" value="" min="1920-01-01" max="2035-12-31"></div>
@@ -923,18 +922,18 @@ document.querySelectorAll('.tab-btn').forEach(function (btn) {
     }
     pickRows = rows; pickSel = sel;
     if (!rows.length) { box.classList.add('hidden'); box.innerHTML = ''; return; }
-    var html = '<div class="hj-pick-hint">글자를 누르면 <b>이름 한자</b> 칸에 채워져요 · 옆으로 밀어서 더 골라요</div>';
+    var html = '';
     for (var r = 0; r < rows.length; r++) {
       var row = rows[r];
       var role = r === 0 ? '성씨' : '이름';
       var cur = sel[r] || '';
-      var head = '<div class="hj-pick-head"><span class="hj-pick-syl">' + escHtml(row.syl) + '</span><span class="hj-pick-role">' + role + '</span><span class="hj-pick-cur" data-cur="' + r + '">' + (cur ? escHtml(cur) : '') + '</span></div>';
+      var head = '<div class="hj-pick-head"><span class="hj-pick-syl">' + escHtml(row.syl) + '</span><span class="hj-pick-meta"><span class="hj-pick-role">' + role + '</span><span class="hj-pick-cur" data-cur="' + r + '">' + (cur ? escHtml(cur) : '') + '</span></span></div>';
       if (!row.valid) {
-        html += '<div class="hj-pick-row">' + head + '<div class="hj-pick-empty">완성된 한글을 입력하면 한자를 고를 수 있어요.</div></div>';
+        html += '<div class="hj-pick-row">' + head + '<div class="hj-pick-empty">완성된 한글만 선택할 수 있어요.</div></div>';
         continue;
       }
       if (!row.chars.length) {
-        html += '<div class="hj-pick-row">' + head + '<div class="hj-pick-empty">이 글자의 추천 한자가 아직 없어요. <b>이름 한자</b> 칸에 직접 입력해 주세요.</div></div>';
+        html += '<div class="hj-pick-row">' + head + '<div class="hj-pick-empty">추천 한자 없음 — 아래 칸에 직접 입력</div></div>';
         continue;
       }
       var chips = '<button type="button" class="hj-chip hj-chip-none' + (cur ? '' : ' active') + '" data-idx="' + r + '" data-hj="" aria-pressed="' + (cur ? 'false' : 'true') + '">선택 안 함</button>';
@@ -946,10 +945,8 @@ document.querySelectorAll('.tab-btn').forEach(function (btn) {
       }
       html += '<div class="hj-pick-row">' + head + '<div class="hj-pick-scroll">' + chips + '</div></div>';
     }
-    html += '<div class="hj-pick-note hidden" id="nmPickNote"></div>';
     box.innerHTML = html;
     box.classList.remove('hidden');
-    pickerUpdateNote();
   }
   function pickerRowVisual(idx) {
     var box = $('nmHanjaPicker');
@@ -964,21 +961,6 @@ document.querySelectorAll('.tab-btn').forEach(function (btn) {
     }
     var curEl = box.querySelector ? box.querySelector('.hj-pick-cur[data-cur="' + idx + '"]') : null;
     if (curEl) curEl.textContent = cur;
-  }
-  function pickerUpdateNote() {
-    var note = $('nmPickNote');
-    if (!note) return;
-    var miss = [], got = 0;
-    for (var i = 0; i < pickSel.length; i++) {
-      if (pickSel[i]) got++; else if (pickRows[i] && pickRows[i].valid) miss.push(pickRows[i].syl);
-    }
-    if (got > 0 && miss.length > 0) {
-      note.innerHTML = '아직 안 고른 글자: <b>' + escHtml(miss.join('·')) + '</b> — 고른 글자만 한자 칸에 들어가요.';
-      note.classList.remove('hidden');
-    } else {
-      note.innerHTML = '';
-      note.classList.add('hidden');
-    }
   }
   function pickerSyncInput() {
     var el = $('nmHanja');
@@ -1011,7 +993,6 @@ document.querySelectorAll('.tab-btn').forEach(function (btn) {
     for (var q = 0; q < pickRows.length; q++) {
       if (next[q] !== pickSel[q]) { pickSel[q] = next[q]; pickerRowVisual(q); }
     }
-    pickerUpdateNote();
   }
   (function initHanjaPicker() {
     var nameEl = $('nmUserName');
@@ -1034,7 +1015,6 @@ document.querySelectorAll('.tab-btn').forEach(function (btn) {
       if (h && row.chars.indexOf(h) < 0) return;
       pickSel[idx] = h;
       pickerRowVisual(idx);
-      pickerUpdateNote();
       pickerSyncInput();
     });
     pickerRender();
