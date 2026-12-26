@@ -200,11 +200,11 @@
   </div>
 
   <div class="cta-card">
-    <span class="badge">2027 정미년 1:1 맞춤 리포트</span>
-    <h2>내 사주 1:1 정밀 풀이<br>A4 5페이지 상세 PDF<br>(4,900원)</h2>
-    <p>재물·직장/사업·연애·건강 상세 운세 · 1~12월 월별 흐름 · 분기별 체크리스트 · 나만의 개운법까지 소장용 PDF로 보내드려요.</p>
+    <span class="badge">2027 정미년 1:1 맞춤 상담</span>
+    <h2>내 사주 1:1 상담 신청</h2>
+    <p>재물·직장/사업·연애·건강 상세 운세 · 1~12월 월별 흐름 · 분기별 체크리스트 · 나만의 개운법까지 1:1 맞춤 상담으로 안내해 드려요.</p>
     <a class="cta-btn" href="https://open.kakao.com/o/sZPRqR1i" target="_blank" rel="noopener">
-      💬 카카오톡으로 2027 신년운세 PDF 신청하기
+      💬 카카오톡 1:1 상담 신청하기
     </a>
   </div>
 
@@ -287,11 +287,11 @@
     </div>
 
     <div class="cta-card">
-      <span class="badge">2027 정미년 1:1 맞춤 궁합 리포트</span>
-      <h2>두 사람 1:1 정밀 궁합 풀이<br>A4 상세 분석 PDF<br>(7,900원)</h2>
-      <p>일간·일지 합충 정밀 풀이 · 상세 갈등 포인트 · 시기별 궁합 · 소통 처방 · 2027년 두 사람의 월별 애정 흐름까지 소장용 PDF로 보내드려요.</p>
+      <span class="badge">2027 정미년 1:1 맞춤 궁합 상담</span>
+      <h2>두 사람 1:1 궁합 상담 신청</h2>
+      <p>일간·일지 합충 정밀 풀이 · 상세 갈등 포인트 · 시기별 궁합 · 소통 처방 · 2027년 두 사람의 월별 애정 흐름까지 1:1 맞춤 상담으로 안내해 드려요.</p>
       <a class="cta-btn" href="https://open.kakao.com/o/sZPRqR1i" target="_blank" rel="noopener">
-        💬 카카오톡으로 정밀 궁합 PDF 신청하기
+        💬 카카오톡 1:1 상담 신청하기
       </a>
     </div>
 
@@ -342,11 +342,11 @@
     </div>
 
     <div class="cta-card">
-      <span class="badge">정통 성명학 맞춤 리포트</span>
-      <h2>내 사주에 맞는<br>정밀 이름풀이 · 작명<br>맞춤 분석 상세 PDF<br>(9,900원)</h2>
-      <p>부족 오행을 채우는 한자 방향 · 추천 이름 한자 5선 · 원획수 81수리(원·형·이·정 4격) · 음양 배합 · 불용문자 점검까지 한 번에 정리해 드려요.</p>
+      <span class="badge">정통 성명학 1:1 맞춤 상담</span>
+      <h2>1:1 이름풀이 · 작명 상담 신청</h2>
+      <p>부족 오행을 채우는 한자 방향 · 추천 이름 한자 5선 · 원획수 81수리(원·형·이·정 4격) · 음양 배합 · 불용문자 점검까지 1:1 맞춤 상담으로 안내해 드려요.</p>
       <a class="cta-btn" href="https://open.kakao.com/o/sZPRqR1i" target="_blank" rel="noopener">
-        💬 카카오톡으로 정밀 작명 PDF 신청하기
+        💬 카카오톡 1:1 상담 신청하기
       </a>
     </div>
 
@@ -508,7 +508,7 @@ function render() {
     `십성 ${yStemSip}·${yBranchSip}`,
     `일지 ${BRANCHES[s.dBranch]}×未 ${rel.rel}`
   ].map(t => `<span class="tag-chip">#${t}</span>`).join("");
-  document.getElementById("yearLockNote").innerHTML = `재물·직장·연애·건강 상세 운세, 1~12월 월별 흐름, 나만의 개운법은 아래 <strong>1:1 맞춤 PDF</strong>에서 확인하세요.`;
+  document.getElementById("yearLockNote").innerHTML = `재물·직장·연애·건강 상세 운세, 1~12월 월별 흐름, 나만의 개운법은 아래 <strong>1:1 상담</strong>으로 자세히 안내해 드려요.`;
 }
 document.getElementById("btnCalc").onclick = render;
 
@@ -741,7 +741,7 @@ document.querySelectorAll('.tab-btn').forEach(function (btn) {
     $('ghCoreList').innerHTML =
       '<li><b>일간 ' + STEMS[s1.dStem] + STEMS_HJ[s1.dStem] + ' × ' + STEMS[s2.dStem] + STEMS_HJ[s2.dStem] + ' — ' + heaven.badge + '</b><br>' + heaven.short + '</li>' +
       '<li><b>일지 ' + j1 + ' × ' + j2 + ' — ' + ilji.badge + '</b><br>' + ilji.short + '</li>';
-    $('ghLockNote').innerHTML = '상세 갈등 포인트 · 시기별 궁합 · 소통 처방은 아래 <strong>1:1 맞춤 궁합 PDF</strong>에서 확인하세요.';
+    $('ghLockNote').innerHTML = '상세 갈등 포인트 · 시기별 궁합 · 소통 처방은 아래 <strong>1:1 궁합 상담</strong>으로 자세히 안내해 드려요.';
 
     var ra = $('ghResultArea');
     ra.classList.remove('hidden');
@@ -755,8 +755,8 @@ document.querySelectorAll('.tab-btn').forEach(function (btn) {
   var CHO_EL = { 'ㄱ': 0, 'ㄲ': 0, 'ㅋ': 0, 'ㄴ': 1, 'ㄷ': 1, 'ㄸ': 1, 'ㄹ': 1, 'ㅌ': 1, 'ㅇ': 2, 'ㅎ': 2, 'ㅅ': 3, 'ㅆ': 3, 'ㅈ': 3, 'ㅉ': 3, 'ㅊ': 3, 'ㅁ': 4, 'ㅂ': 4, 'ㅃ': 4, 'ㅍ': 4 };
   var SHORT = ['목', '화', '토', '금', '수'];
   var LACK_MEAN = ['성장·도전·추진력', '열정·표현력·기쁨', '안정·신뢰·중심', '결단·원칙·재물 감각', '지혜·유연함·소통'];
-  var NM_LOCK_DEFAULT = '부족한 오행을 채우는 한자 방향과 실제 추천 이름 한자 5선 · 원획수 81수리(원·형·이·정 4격) 분석은 아래 <strong>1:1 맞춤 작명 PDF</strong>에서 확인하세요.';
-  var NM_LOCK_HANJA = '원·형·이·정 4격 전체 정밀 풀이 및 부족 오행 보완 추천 한자 5선은 아래 <strong>1:1 맞춤 작명 PDF</strong>에서 확인하세요.';
+  var NM_LOCK_DEFAULT = '부족한 오행을 채우는 한자 방향과 실제 추천 이름 한자 5선 · 원획수 81수리(원·형·이·정 4격) 분석은 아래 <strong>1:1 작명 상담</strong>으로 자세히 안내해 드려요.';
+  var NM_LOCK_HANJA = '원·형·이·정 4격 전체 정밀 풀이 및 부족 오행 보완 추천 한자 5선은 아래 <strong>1:1 작명 상담</strong>으로 자세히 안내해 드려요.';
 
   /* 한자 내장 사전 — 글자: [원획수, 자원오행(0목·1화·2토·3금·4수), 짧은 훈]
      원획수: 강희자전 부수 원획 기준(대법원 인명용 한자·Unihan 기반), 자원오행: 부수 기준 통설
@@ -1069,12 +1069,12 @@ document.querySelectorAll('.tab-btn').forEach(function (btn) {
       if (!allHanja) {
         hjState = { status: 'notice', html: '한자 칸에는 한자만 입력해 주세요. (예: 金李恩)<br>한자를 모르시면 비워 두셔도 한글 발음오행 맛보기는 그대로 보실 수 있어요.' };
       } else if (hjChars.length !== chars.length) {
-        hjState = { status: 'notice', html: '한글 이름은 <strong>' + chars.length + '글자</strong>, 입력하신 한자는 <strong>' + hjChars.length + '글자</strong>로 글자 수가 달라요. 성씨부터 순서대로 입력해 주세요. (예: 김서윤 → 金徐潤)<br>입력하신 한자(<strong>' + escHtml(hjChars.join(' ')) + '</strong>)는 1:1 맞춤 작명 PDF에서 원획수·자원오행을 정밀하게 풀어드립니다.' };
+        hjState = { status: 'notice', html: '한글 이름은 <strong>' + chars.length + '글자</strong>, 입력하신 한자는 <strong>' + hjChars.length + '글자</strong>로 글자 수가 달라요. 성씨부터 순서대로 입력해 주세요. (예: 김서윤 → 金徐潤)<br>입력하신 한자(<strong>' + escHtml(hjChars.join(' ')) + '</strong>)는 1:1 작명 상담에서 원획수·자원오행을 정밀하게 풀어드립니다.' };
       } else {
         var infos = hjChars.map(function (h) { return HANJA_DB[h]; });
         var missing = hjChars.filter(function (h, i) { return !infos[i]; });
         if (missing.length) {
-          hjState = { status: 'notice', html: '입력하신 한자(<strong>' + escHtml(missing.join(' ')) + '</strong>)는 1:1 맞춤 작명 PDF에서 원획수·자원오행을 정밀하게 풀어드립니다.<br>내장 사전에 없는 희귀 한자라 한자 맛보기는 생략할게요.' };
+          hjState = { status: 'notice', html: '입력하신 한자(<strong>' + escHtml(missing.join(' ')) + '</strong>)는 1:1 작명 상담에서 원획수·자원오행을 정밀하게 풀어드립니다.<br>내장 사전에 없는 희귀 한자라 한자 맛보기는 생략할게요.' };
         } else {
           hjState = { status: 'ok', chars: hjChars, infos: infos };
         }
